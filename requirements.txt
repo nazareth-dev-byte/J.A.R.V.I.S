@@ -1,0 +1,9 @@
+google-genai>=1.30
+python-dotenv
+numpy
+sounddevice
+SpeechRecognition>=3.14
+edge-tts
+keyboard
+psutil
+Pillow
